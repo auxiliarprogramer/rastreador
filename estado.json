@@ -1,22 +1,9 @@
 {
   "consulta": "Calendario",
   "tienda": "https://www.maquillajetrendyshop.com",
-  "ultimaRevision": "2026-12-12T10:33:23+00:00",
-  "productos": [
-    {
-      "id": "1076",
-      "nombre": "Caja Calendario Niñas Ref CCN2861",
-      "referencia": "STN-CCN2861",
-      "url": "https://www.maquillajetrendyshop.com/caja-calendario-ninas-ccn2861/p",
-      "disponible": true,
-      "stock": 79,
-      "precio": 40000.0,
-      "imagen": "https://b2ctrendy.vteximg.com.br/arquivos/ids/164729/STN-CCN2861-1.jpg?v=639325991000700000"
-    }
-  ],
-  "alertasEnviadas": [
-    "1076"
-  ],
+  "ultimaRevision": "2026-12-13T02:15:16+00:00",
+  "productos": [],
+  "alertasEnviadas": [],
   "telegram": {
     "destino": "@RastTrendyBot",
     "configurado": true,
